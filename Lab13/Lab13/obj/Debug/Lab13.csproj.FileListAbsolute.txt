@@ -1,0 +1,15 @@
+D:\Lab13\Lab13\bin\Debug\Lab13.exe.config
+D:\Lab13\Lab13\bin\Debug\Lab13.exe
+D:\Lab13\Lab13\bin\Debug\Lab13.pdb
+D:\Lab13\Lab13\obj\Debug\Lab13.csproj.AssemblyReference.cache
+D:\Lab13\Lab13\obj\Debug\Lab13.Properties.Resources.resources
+D:\Lab13\Lab13\obj\Debug\Lab13.csproj.GenerateResource.cache
+D:\Lab13\Lab13\obj\Debug\Lab13.csproj.CoreCompileInputs.cache
+D:\Lab13\Lab13\obj\Debug\Lab13.exe
+D:\Lab13\Lab13\obj\Debug\Lab13.pdb
+C:\Users\Student\Desktop\Lab13\Lab13\bin\Debug\Lab13.exe.config
+C:\Users\Student\Desktop\Lab13\Lab13\obj\Debug\Lab13.exe
+C:\Users\Student\Desktop\Lab13\Lab13\obj\Debug\Lab13.pdb
+C:\Users\Student\Desktop\Lab13\Lab13\obj\Debug\Lab13.csprojResolveAssemblyReference.cache
+C:\Users\Student\Desktop\Lab13\Lab13\obj\Debug\Lab13.Properties.Resources.resources
+C:\Users\Student\Desktop\Lab13\Lab13\obj\Debug\Lab13.csproj.GenerateResource.Cache
